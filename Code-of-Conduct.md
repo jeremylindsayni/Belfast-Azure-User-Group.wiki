@@ -1,5 +1,3 @@
-# Code of Conduct
-
 *Last Updated:  02-Oct-2019*
 
 The Belfast Azure User Group is a community-organized Meetup intended for networking and collaboration in the community.
